@@ -8,11 +8,11 @@ I highly recommend that you use [Violentmonkey](https://violentmonkey.github.io/
 
 ## Install Safeway Coupon Auto-clipper
 
-After Violentmonkey has been installed, Click the Violentmonkey icon in your browser and then click the cog wheel to open the Violentmonkey dashboard.
+1) Click the Violentmonkey icon in your browser and then click the cog wheel to open the Violentmonkey dashboard.
 
-Then, click the `+` icon in the top left of your screen and click `Install from URL`.
+2) Click the `+` icon in the top left of your screen and click `Install from URL`.
 
-Paste in the following URL and you're ready to go!
+3) Paste in the following URL and you're ready to go!
 
 `https://raw.githubusercontent.com/douglasparker/safeway-coupon-auto-clipper/main/userscript.js`
 
