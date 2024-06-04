@@ -16,6 +16,6 @@ Paste in the following URL and you're ready to go!
 
 `https://raw.githubusercontent.com/douglasparker/safeway-coupon-auto-clipper/main/userscript.js`
 
-## Usage
+## Start Saving!
 
 Now, all you have to do is visit the [Safeway Just For U](https://www.safeway.com/foru/coupons-deals.html) website and make sure you're logged into your Safeway account. Safeway Coupon Auto-clipper will load all of the available coupons and clip them for you every time you visit this page.
