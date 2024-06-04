@@ -23,4 +23,4 @@ I highly recommend that you use [Violentmonkey](https://violentmonkey.github.io/
 
 ## Start Saving!
 
-Now, all you have to do is visit the [Safeway Just For U](https://www.safeway.com/foru/coupons-deals.html) website and make sure you're logged into your Safeway account. Safeway Coupon Auto-clipper will load all of the available coupons and clip them for you every time you visit this page.
+Now, all you have to do is visit the [Safeway Just For U](https://www.safeway.com/foru/coupons-deals.html) website and make sure you're logged into your Safeway account. Safeway Coupon Auto-clipper will load all of the available coupons and clip them for you every time you visit.
