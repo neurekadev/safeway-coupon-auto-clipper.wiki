@@ -1,5 +1,10 @@
 # Getting Started
 
+> [!TIP]
+> Changes to the Safeway website can break this userscript.
+> 
+> Please submit a bug report [here](https://github.com/douglasparker/safeway-coupon-auto-clipper/issues) if you have any issues.
+
 ## Install a Userscript Manager
 
 Before you can install the Safeway Coupon Auto-clipper, you need to install a Userscript Manager extension for your desktop web browser.
